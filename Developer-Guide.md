@@ -1,17 +1,16 @@
 # Past Updates
-### January 5, 2025 - v1.0rc1, _Current Version_
+### January 5, 2025 - v0.9, _Current Version_
 - Enabling users to manually delete citations.
 - Added _about info_ of the project in the generator.
 - Added Keystone citation regulation in the generator.
 - Numbered and alphabetical output of Chinese citations, as per regulation required.
-- Enabling non-volatile storage of citations.
 - Bugfixes.
 
-### December 22, 2024 - v0.9
+### December 22, 2024 - v0.8
 - Allowed Chinese input sorting.
 - Bugfixes.
 
-### December 20, 2024 - v0.8
+### December 20, 2024 - v0.7
 
 Initial Commit to Github. Package including:
 - Main window, new citation window.
