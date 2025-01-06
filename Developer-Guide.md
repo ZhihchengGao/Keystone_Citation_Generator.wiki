@@ -1,25 +1,27 @@
 # Past Updates
 
-### January 6, 2025 - v1.0rc1
-**_Current Version_**
+### v1.0rc1
+**_January 6 2025 (Current Version)_**
 - Adding offline storage of citation entries
 - Automatic retrieving/storing citations to non volatile storage
 - Bugfixes
 
-### January 5, 2025 - v0.9
+### v0.9
+_January 5, 2025_
 - Enabling users to manually delete citations.
 - Added _about info_ of the project in the generator.
 - Added Keystone citation regulation in the generator.
 - Numbered and alphabetical output of Chinese citations, as per regulation required.
 - Bugfixes.
 
-### December 22, 2024 - v0.8
+### v0.8
+_December 22, 2024_
 - Allowed Chinese input sorting.
 - Bugfixes.
 
-### December 20, 2024 - v0.7
-
-Initial Commit to Github. Package including:
+### v0.7
+_December 20, 2024_
+Initial Commit on Github. Package including:
 - Main window, new citation window.
 - Generating citations of class [M], [N], [J], [D], [R], [Z] and online equivalents; [EB/OL], [DB/OL].
 - Citation displayed in the `Main` text field, supports English alphabetical sorting.
