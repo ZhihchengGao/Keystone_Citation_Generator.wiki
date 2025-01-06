@@ -1,5 +1,12 @@
 # Past Updates
-### January 5, 2025 - v0.9, _Current Version_
+
+### January 6, 2025 - v1.0rc1
+**_Current Version_**
+- Adding offline storage of citation entries
+- Automatic retrieving/storing citations to non volatile storage
+- Bugfixes
+
+### January 5, 2025 - v0.9
 - Enabling users to manually delete citations.
 - Added _about info_ of the project in the generator.
 - Added Keystone citation regulation in the generator.
