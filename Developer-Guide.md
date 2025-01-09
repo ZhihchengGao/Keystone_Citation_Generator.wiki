@@ -1,7 +1,15 @@
 # Past Updates
 
+### v1.0rc2
+**_January 9, 2025 (Current Version)_**
+
+- Fixed consistencies of language usage
+- Modified storage directory for distributability concerns
+- Updated annotations
+- Bugfixes
+
 ### v1.0rc1
-**_January 6 2025 (Current Version)_**
+_January 6 2025_
 - Adding offline storage of citation entries
 - Automatic retrieving/storing citations to non volatile storage
 - Bugfixes
