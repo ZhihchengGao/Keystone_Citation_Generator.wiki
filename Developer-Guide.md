@@ -1,7 +1,13 @@
 # Past Updates
 
+### v1.0rc3
+**_January 11, 2025 (Current Version)_**
+- Added multiple help button
+- .app package included
+- Bugfixes
+
 ### v1.0rc2
-**_January 9, 2025 (Current Version)_**
+_January 9, 2025_
 
 - Fixed consistencies of language usage
 - Modified storage directory for distributability concerns
