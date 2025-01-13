@@ -1,5 +1,11 @@
 # Past Updates
 
+### v1.0.0
+**_January 12, 2025 (Current Version)_**
+
+**[RELEASE]**
+- Bugfixes
+
 ### v1.0rc3
 **_January 11, 2025 (Current Version)_**
 - Added multiple help button
