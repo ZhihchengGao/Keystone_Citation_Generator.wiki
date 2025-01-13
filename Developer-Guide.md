@@ -5,7 +5,7 @@
 - Bugfixes
 
 ### v1.0rc3
-**_January 11, 2025 (Current Version)_**
+**_January 11, 2025_**
 - Added multiple help button
 - .app package included
 - Bugfixes
@@ -45,6 +45,7 @@ Initial Commit on Github. Package including:
 - Citation displayed in the `Main` text field, supports English alphabetical sorting.
 
 # Class Relationships
-![exported_from_idea drawio](https://github.com/user-attachments/assets/c17f5fc5-419a-48d6-ab2a-0658b36965ab)
+
+<img width="1050" alt="UML" src="https://github.com/user-attachments/assets/866e7965-1070-456a-85c7-5c771d031ee2" />
 
 
