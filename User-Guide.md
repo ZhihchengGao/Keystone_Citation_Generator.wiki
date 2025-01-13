@@ -65,4 +65,10 @@ style= "text-align: center;"/>
 <img width="400" alt="Citation Copied Popup" src="https://github.com/user-attachments/assets/4dfa37b8-da75-430f-b096-8f58983601dc" />
 
 ## Local Storage
-The generator stores the citation in your `user/username` directory as `DO NOT DELETE KCG storage.txt`. If you delete of move this file, a new file will be created next time when you update citation or open the generator. However, your stored citation will be lost.
+The generator stores the citation in your `user/username` directory as `DO NOT DELETE KCG storage.txt`. If you delete of move this file, a new file will be created next time when you update the citation or open the generator. However, your stored citation will be lost.
+
+# DONATE!
+**Advertisement from Mr. Toby: Donate to Gansu Children!!!**
+
+<p align="center">
+<img width="400" alt="Screenshot 2025-01-13 at 11 12 16" src="https://github.com/user-attachments/assets/382e2d4d-e054-4cd8-a4df-4978172d5944" />
