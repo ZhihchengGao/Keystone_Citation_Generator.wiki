@@ -5,7 +5,7 @@
 - Bugfixes
 
 ### v1.0rc3
-**_January 11, 2025_**
+_January 11, 2025_
 - Added multiple help button
 - .app package included
 - Bugfixes
