@@ -1,7 +1,14 @@
 # Past Updates
 
+### v1.0.1
+**August 11, 2026, RELEASE**
+- Bugfixes, release.
+
+I am not going to lie, this is not a great program, but it was my first project and it works, now its almost two years
+since I started to work on this, and I am very proud of how far I got.
+
 ### v1.0.0
-**_January 12, 2025 (Current Version)_** **[RELEASE]**
+_January 12, 2025_
 - Bugfixes
 
 ### v1.0rc3
@@ -12,7 +19,6 @@ _January 11, 2025_
 
 ### v1.0rc2
 _January 9, 2025_
-
 - Fixed consistencies of language usage
 - Modified storage directory for distributability concerns
 - Updated annotations
@@ -36,16 +42,5 @@ _January 5, 2025_
 _December 22, 2024_
 - Allowed Chinese input sorting.
 - Bugfixes.
-
-### v0.7
-_December 20, 2024_
-Initial Commit on Github. Package including:
-- Main window, new citation window.
-- Generating citations of class [M], [N], [J], [D], [R], [Z] and online equivalents; [EB/OL], [DB/OL].
-- Citation displayed in the `Main` text field, supports English alphabetical sorting.
-
-# Class Relationships
-
-<img width="1050" alt="UML" src="https://github.com/user-attachments/assets/866e7965-1070-456a-85c7-5c771d031ee2" />
 
 
